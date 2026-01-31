@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.fullscreen-input {
+    width: 100vw;
+    height: 100vh;
+    background: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+
+.square {
+    width: 200px;
+    height: 200px;
+    background: yellow;
+    position: absolute;
+    top: 0;  
+    left: 0;    
+    border: 3px solid black;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
